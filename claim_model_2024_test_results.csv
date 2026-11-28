@@ -1,0 +1,5 @@
+Actual Outcome,Predicted Outcome,Employer-Year Count
+No Claim,No Claim,1916
+No Claim,Claim,1395
+Claim,No Claim,857
+Claim,Claim,7495
