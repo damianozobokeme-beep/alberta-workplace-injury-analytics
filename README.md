@@ -6,7 +6,9 @@ This project examines Alberta workplace injury claims from 2020 to 2024 and test
 
 ## Dashboard Preview
 
-![Alberta Workplace Injury Trends and Prediction dashboard showing historical claim totals, annual claim rates, industry comparisons, and 2024 model performance](./dashboard.webp)
+![Alberta Workplace Injury Trends and Prediction dashboard showing historical claim totals, annual claim rates, industry comparisons, and 2024 model performance]## Dashboard Preview
+
+![Alberta Workplace Injury Trends and Prediction dashboard](./Alberta%20Workplace%20injury%20dashboard%20Picture%281%29.webp)
 
 *The historical visuals show all industries and reporting years. The model section summarizes results for 11,663 labelled employer-year records from the held-out 2024 test set.*
 
